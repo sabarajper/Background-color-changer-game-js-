@@ -1,0 +1,24 @@
+
+.container{
+     text-align: center;
+}
+h1{
+    font-family: "Honk";
+     padding: 50px;
+    display: flex;
+    justify-content: center;
+}
+button {
+    padding: 12px 25px;
+    background: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #555;
+}
